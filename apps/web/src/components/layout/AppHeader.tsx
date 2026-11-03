@@ -26,6 +26,9 @@ export default function AppHeader({ onMenuClick }: AppHeaderProps) {
     )?.[1] ||
     "Professional Workspace";
 
+  const breadcrumbTitle =
+    pathname === "/" ? "Overview" : pageTitle;
+
   return (
     <header className="flex h-[104px] items-center justify-between border-b border-[var(--border)] bg-[var(--background)] px-5 sm:px-8">
       <div className="flex items-center gap-4">
@@ -44,7 +47,9 @@ export default function AppHeader({ onMenuClick }: AppHeaderProps) {
               Professional Workspace
             </span>
             <span className="hidden text-slate-600 sm:inline">/</span>
-            <span className="text-slate-400">Overview</span>
+            <span className="text-slate-400">
+              {breadcrumbTitle}
+            </span>
           </div>
 
           <h2 className="mt-1 text-base font-bold text-white sm:text-lg">
