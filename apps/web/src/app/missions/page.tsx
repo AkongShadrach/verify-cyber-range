@@ -1,3 +1,4 @@
+import AppShell from "@/components/layout/AppShell";
 
 const missions = [
   {
@@ -81,7 +82,8 @@ const missionStages = [
 
 export default function MissionsPage() {
   return (
-    <div className="min-h-screen px-6 py-10 sm:px-8 lg:px-12">
+    <AppShell>
+      <div className="min-h-screen px-6 py-10 sm:px-8 lg:px-12">
       <div className="mx-auto max-w-[1500px]">
         {/* Page introduction */}
         <section className="mb-10">
@@ -360,7 +362,8 @@ export default function MissionsPage() {
             VERIFY CYBER RANGE · PRACTICAL CYBERSECURITY MISSIONS
           </p>
         </footer>
-      </div>
+            </div>
     </div>
+    </AppShell>
   );
 }
