@@ -141,9 +141,7 @@ export default function AcademyPage() {
 
           <Card>
             <p className="text-xs text-slate-500">Learning Model</p>
-            <p className="mt-3 text-xl font-bold text-white">
-              Hybrid
-            </p>
+            <p className="mt-3 text-xl font-bold text-white">Hybrid</p>
             <p className="mt-2 text-xs text-slate-500">
               Theory and practical exercises
             </p>
@@ -151,9 +149,7 @@ export default function AcademyPage() {
 
           <Card>
             <p className="text-xs text-slate-500">Practical Training</p>
-            <p className="mt-3 text-xl font-bold text-white">
-              Hands-on
-            </p>
+            <p className="mt-3 text-xl font-bold text-white">Hands-on</p>
             <p className="mt-2 text-xs text-slate-500">
               Guided professional workflows
             </p>
@@ -167,6 +163,75 @@ export default function AcademyPage() {
             <p className="mt-2 text-xs text-slate-500">
               Skills developed progressively
             </p>
+          </Card>
+        </section>
+
+        {/* Shared Foundation Academy entry */}
+        <section>
+          <Card
+            padding="lg"
+            className="relative overflow-hidden rounded-2xl border border-cyan-500/25 bg-gradient-to-br from-[#102b40] via-[#112438] to-[#101b2b]"
+          >
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+              <div className="flex-1">
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-cyan-500/20 bg-cyan-500/10 text-xl text-cyan-400">
+                    <span aria-hidden="true">◆</span>
+                  </span>
+
+                  <span className="text-xs font-bold tracking-[0.18em] text-cyan-400">
+                    LEVEL 01 · SHARED LEARNING
+                  </span>
+                </div>
+
+                <h2 className="mt-5 text-xl font-bold text-white md:text-2xl">
+                  Foundation Academy
+                </h2>
+
+                <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-300">
+                  Build the technical knowledge and essential skills
+                  required for a successful cybersecurity career.
+                  Explore five shared foundation courses covering
+                  computer systems, networking, cybersecurity,
+                  programming and professional security practices.
+                </p>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {[
+                    "Computer Systems",
+                    "Networking",
+                    "Cybersecurity",
+                    "Programming",
+                    "Professional Practice",
+                  ].map((course) => (
+                    <span
+                      key={course}
+                      className="rounded-lg border border-cyan-500/15 bg-slate-950/30 px-3 py-2 text-xs text-slate-300"
+                    >
+                      {course}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="flex shrink-0 flex-col gap-3 lg:w-56">
+                <div className="rounded-xl border border-cyan-500/20 bg-slate-950/30 p-4 text-center">
+                  <p className="text-3xl font-bold text-cyan-400">05</p>
+                  <p className="mt-1 text-xs text-slate-400">
+                    Shared foundation courses
+                  </p>
+                  <p className="mt-2 text-xs text-slate-500">
+                    Supporting all 10 career pathways
+                  </p>
+                </div>
+
+                <Link href="/academy/foundations" className="block">
+                  <Button className="w-full">
+                    Explore Foundations →
+                  </Button>
+                </Link>
+              </div>
+            </div>
           </Card>
         </section>
 
@@ -200,9 +265,10 @@ export default function AcademyPage() {
                     {pathway.number}
                   </span>
 
-                  <StatusBadge status={pathway.status as
-                    | "operational"
-                    | "coming-soon"}
+                  <StatusBadge
+                    status={
+                      pathway.status as "operational" | "coming-soon"
+                    }
                   />
                 </div>
 
@@ -231,17 +297,17 @@ export default function AcademyPage() {
                       className="mt-4 block"
                     >
                       <Button className="w-full">
-  Explore Pathway →
-</Button>
+                        Explore Pathway →
+                      </Button>
                     </Link>
                   ) : (
                     <Button
-  className="w-full"
-  variant="outline"
-  disabled
->
-  Coming Soon
-</Button>
+                      className="w-full"
+                      variant="outline"
+                      disabled
+                    >
+                      Coming Soon
+                    </Button>
                   )}
                 </div>
               </Card>
